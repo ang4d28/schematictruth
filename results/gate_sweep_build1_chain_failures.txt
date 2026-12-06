@@ -1,0 +1,78 @@
+Gate Sweep Summary (seeds 0-99, all difficulties)
+============================================================
+
+Total failures: 82 / 300
+
+Failures by family:
+  chain               :  82
+
+Failures by difficulty:
+  easy    :  50
+  medium  :  32
+  hard    :   0
+
+Failures by message:
+   19  Geometry partition [frozenset({'n0', 'n3'}), frozenset({'n1'}), frozenset({'n2'})] != circuit partition [frozenset({'n0', 'n3', 'n1', 'n2'})]
+   17  Geometry partition [frozenset({'n5', 'n0', 'n4'}), frozenset({'n1'}), frozenset({'n3', 'n2'})] != circuit partition [frozenset({'n3', 'n5', 'n0', 'n1', 'n4', 'n2'})]
+   14  Geometry partition [frozenset({'n0', 'n4'}), frozenset({'n1'}), frozenset({'n3', 'n2'})] != circuit partition [frozenset({'n3', 'n0', 'n1', 'n4', 'n2'})]
+   13  Geometry partition [frozenset({'n0', 'n8', 'n6', 'n7'}), frozenset({'n1', 'n2'}), frozenset({'n5', 'n3', 'n4'})] != circuit partition [frozenset({'n6', 'n0', 'n8', 'n4', 'n3', 'n5', 'n1', 'n2', 'n7'})]
+   10  Geometry partition [frozenset({'n0', 'n6', 'n7'}), frozenset({'n1'}), frozenset({'n3', 'n2'}), frozenset({'n5', 'n4'})] != circuit partition [frozenset({'n6', 'n0', 'n4', 'n3', 'n5', 'n1', 'n2', 'n7'})]
+    9  Geometry partition [frozenset({'n0', 'n6'}), frozenset({'n1'}), frozenset({'n3', 'n2'}), frozenset({'n5', 'n4'})] != circuit partition [frozenset({'n3', 'n6', 'n5', 'n0', 'n1', 'n4', 'n2'})]
+
+First 10 failures:
+1. seed=1 difficulty=easy family=chain
+   - Geometry partition [frozenset({'n0', 'n3'}), frozenset({'n1'}), frozenset({'n2'})] != circuit partition [frozenset({'n0', 'n3', 'n1', 'n2'})]
+   - Wire segment 0 at (180, 60) is not dark
+   - Wire segment 1 at (300, 180) is not dark
+   - Wire segment 2 at (300, 300) is not dark
+   - Wire segment 3 at (60, 300) is not dark
+2. seed=2 difficulty=easy family=chain
+   - Geometry partition [frozenset({'n0', 'n3'}), frozenset({'n1'}), frozenset({'n2'})] != circuit partition [frozenset({'n0', 'n3', 'n1', 'n2'})]
+   - Wire segment 0 at (180, 60) is not dark
+   - Wire segment 1 at (300, 180) is not dark
+   - Wire segment 2 at (300, 300) is not dark
+   - Wire segment 3 at (60, 300) is not dark
+3. seed=3 difficulty=easy family=chain
+   - Geometry partition [frozenset({'n0', 'n3'}), frozenset({'n1'}), frozenset({'n2'})] != circuit partition [frozenset({'n0', 'n3', 'n1', 'n2'})]
+   - Wire segment 0 at (180, 60) is not dark
+   - Wire segment 1 at (300, 180) is not dark
+   - Wire segment 2 at (300, 300) is not dark
+   - Wire segment 3 at (60, 300) is not dark
+4. seed=6 difficulty=easy family=chain
+   - Geometry partition [frozenset({'n5', 'n0', 'n4'}), frozenset({'n1'}), frozenset({'n3', 'n2'})] != circuit partition [frozenset({'n3', 'n5', 'n0', 'n1', 'n4', 'n2'})]
+   - Wire segment 1 at (300, 60) is not dark
+   - Wire segment 3 at (420, 300) is not dark
+   - Wire segment 4 at (420, 420) is not dark
+5. seed=7 difficulty=easy family=chain
+   - Geometry partition [frozenset({'n0', 'n4'}), frozenset({'n1'}), frozenset({'n3', 'n2'})] != circuit partition [frozenset({'n3', 'n0', 'n1', 'n4', 'n2'})]
+   - Wire segment 1 at (300, 60) is not dark
+   - Wire segment 3 at (420, 300) is not dark
+   - Wire segment 4 at (420, 420) is not dark
+6. seed=10 difficulty=easy family=chain
+   - Geometry partition [frozenset({'n5', 'n0', 'n4'}), frozenset({'n1'}), frozenset({'n3', 'n2'})] != circuit partition [frozenset({'n3', 'n5', 'n0', 'n1', 'n4', 'n2'})]
+   - Wire segment 1 at (300, 60) is not dark
+   - Wire segment 3 at (420, 300) is not dark
+   - Wire segment 4 at (420, 420) is not dark
+7. seed=14 difficulty=easy family=chain
+   - Geometry partition [frozenset({'n0', 'n3'}), frozenset({'n1'}), frozenset({'n2'})] != circuit partition [frozenset({'n0', 'n3', 'n1', 'n2'})]
+   - Wire segment 0 at (180, 60) is not dark
+   - Wire segment 1 at (300, 180) is not dark
+   - Wire segment 2 at (300, 300) is not dark
+   - Wire segment 3 at (60, 300) is not dark
+8. seed=15 difficulty=easy family=chain
+   - Geometry partition [frozenset({'n0', 'n3'}), frozenset({'n1'}), frozenset({'n2'})] != circuit partition [frozenset({'n0', 'n3', 'n1', 'n2'})]
+   - Wire segment 0 at (180, 60) is not dark
+   - Wire segment 1 at (300, 180) is not dark
+   - Wire segment 2 at (300, 300) is not dark
+   - Wire segment 3 at (60, 300) is not dark
+9. seed=18 difficulty=easy family=chain
+   - Geometry partition [frozenset({'n0', 'n3'}), frozenset({'n1'}), frozenset({'n2'})] != circuit partition [frozenset({'n0', 'n3', 'n1', 'n2'})]
+   - Wire segment 0 at (180, 60) is not dark
+   - Wire segment 1 at (300, 180) is not dark
+   - Wire segment 2 at (300, 300) is not dark
+   - Wire segment 3 at (60, 300) is not dark
+10. seed=19 difficulty=easy family=chain
+   - Geometry partition [frozenset({'n5', 'n0', 'n4'}), frozenset({'n1'}), frozenset({'n3', 'n2'})] != circuit partition [frozenset({'n3', 'n5', 'n0', 'n1', 'n4', 'n2'})]
+   - Wire segment 1 at (300, 60) is not dark
+   - Wire segment 3 at (420, 300) is not dark
+   - Wire segment 4 at (420, 420) is not dark

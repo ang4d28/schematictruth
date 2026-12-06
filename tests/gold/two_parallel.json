@@ -1,0 +1,15 @@
+{
+  "circuit_id": "gold_two_parallel",
+  "difficulty": "easy",
+  "family": "series_parallel",
+  "components": [
+    {"tag": "A", "type": "R", "n1": "n0", "n2": "n1"},
+    {"tag": "D", "type": "R", "n1": "n0", "n2": "n1"},
+    {"tag": "F", "type": "V", "n1": "n0", "n2": "n1"}
+  ],
+  "expected_relations": {
+    "A-D": "parallel",
+    "A-F": "parallel",
+    "D-F": "parallel"
+  }
+}

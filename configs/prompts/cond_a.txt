@@ -1,0 +1,11 @@
+You are analyzing a circuit diagram.
+
+{conventions}
+
+Here is your task:
+{question}
+
+Provide your answer on the last line in this exact format:
+ANSWER: <your answer>
+
+Where <your answer> must be one of: {choices}

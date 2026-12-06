@@ -1,0 +1,15 @@
+Gate Sweep Summary (seeds 0-99, all difficulties)
+============================================================
+
+Total failures: 0 / 300
+
+Failures by family:
+
+Failures by difficulty:
+  easy    :   0
+  medium  :   0
+  hard    :   0
+
+Failures by message:
+
+First 10 failures:

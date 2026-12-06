@@ -1,0 +1,6 @@
+# Dataset generation configuration
+
+families:
+  - series_parallel
+  # chain disabled: layout issues
+  # bridge disabled: layout bug (gate net 0 disconnected)

@@ -1,0 +1,14 @@
+Circuit Diagram Conventions:
+
+1. A dot at a wire junction or crossing means the wires are electrically connected.
+
+2. A crossing without a dot means the wires are NOT connected (they pass over/under each other without touching).
+
+3. Component symbols:
+   - Resistor: zigzag line
+   - Capacitor: two parallel plates
+   - Voltage Source: two parallel plates of different lengths, with a "+" symbol next to the longer plate (positive terminal)
+
+4. Each component is labeled with a single letter tag.
+
+5. Wires are shown as solid black lines connecting components.

@@ -1,0 +1,19 @@
+{
+  "circuit_id": "gold_series_then_parallel",
+  "difficulty": "medium",
+  "family": "series_parallel",
+  "components": [
+    {"tag": "A", "type": "R", "n1": "n0", "n2": "n1"},
+    {"tag": "D", "type": "R", "n1": "n1", "n2": "n2"},
+    {"tag": "E", "type": "R", "n1": "n1", "n2": "n2"},
+    {"tag": "F", "type": "V", "n1": "n2", "n2": "n0"}
+  ],
+  "expected_relations": {
+    "A-D": "neither",
+    "A-E": "neither",
+    "D-E": "parallel",
+    "A-F": "series",
+    "D-F": "neither",
+    "E-F": "neither"
+  }
+}

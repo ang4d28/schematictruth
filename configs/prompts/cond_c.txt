@@ -1,0 +1,14 @@
+You are analyzing a circuit with the following components:
+{inventory}
+
+{conventions}
+
+Here is your task:
+{question}
+
+You do not have access to the circuit diagram image. Answer based only on the component list and question.
+
+Provide your answer on the last line in this exact format:
+ANSWER: <your answer>
+
+Where <your answer> must be one of: {choices}

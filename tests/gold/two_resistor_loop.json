@@ -1,0 +1,15 @@
+{
+  "circuit_id": "gold_two_resistor_loop",
+  "difficulty": "easy",
+  "family": "chain",
+  "components": [
+    {"tag": "A", "type": "R", "n1": "n0", "n2": "n1"},
+    {"tag": "D", "type": "R", "n1": "n1", "n2": "n0"},
+    {"tag": "F", "type": "V", "n1": "n0", "n2": "n1"}
+  ],
+  "expected_relations": {
+    "A-D": "parallel",
+    "A-F": "parallel",
+    "D-F": "parallel"
+  }
+}

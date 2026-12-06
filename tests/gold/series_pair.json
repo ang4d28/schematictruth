@@ -1,0 +1,15 @@
+{
+  "circuit_id": "gold_series_pair",
+  "difficulty": "easy",
+  "family": "chain",
+  "components": [
+    {"tag": "A", "type": "R", "n1": "n0", "n2": "n1"},
+    {"tag": "D", "type": "R", "n1": "n1", "n2": "n2"},
+    {"tag": "F", "type": "V", "n1": "n2", "n2": "n0"}
+  ],
+  "expected_relations": {
+    "A-D": "series",
+    "A-F": "series",
+    "D-F": "series"
+  }
+}

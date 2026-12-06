@@ -1,0 +1,19 @@
+{
+  "circuit_id": "gold_parallel_triple",
+  "difficulty": "easy",
+  "family": "series_parallel",
+  "components": [
+    {"tag": "A", "type": "R", "n1": "n0", "n2": "n1"},
+    {"tag": "D", "type": "R", "n1": "n0", "n2": "n1"},
+    {"tag": "E", "type": "R", "n1": "n0", "n2": "n1"},
+    {"tag": "F", "type": "V", "n1": "n0", "n2": "n1"}
+  ],
+  "expected_relations": {
+    "A-D": "parallel",
+    "A-E": "parallel",
+    "D-E": "parallel",
+    "A-F": "parallel",
+    "D-F": "parallel",
+    "E-F": "parallel"
+  }
+}

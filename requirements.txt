@@ -1,0 +1,13 @@
+pydantic==2.10.4
+networkx==3.4.2
+Pillow==11.0.0
+numpy==2.2.1
+scipy==1.15.1
+pandas==2.2.3
+statsmodels==0.14.4
+matplotlib==3.10.0
+pyyaml==6.0.2
+pytest==8.3.4
+python-dotenv==1.0.1
+openai==1.59.5
+google-genai==1.10.0

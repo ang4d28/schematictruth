@@ -1,0 +1,21 @@
+{
+  "circuit_id": "gold_t_network",
+  "difficulty": "medium",
+  "family": "series_parallel",
+  "components": [
+    {"tag": "A", "type": "R", "n1": "n0", "n2": "n1"},
+    {"tag": "D", "type": "R", "n1": "n1", "n2": "n2"},
+    {"tag": "E", "type": "R", "n1": "n1", "n2": "n3"},
+    {"tag": "F", "type": "V", "n1": "n2", "n2": "n0"},
+    {"tag": "G", "type": "C", "n1": "n3", "n2": "n0"}
+  ],
+  "expected_relations": {
+    "A-D": "neither",
+    "A-E": "neither",
+    "D-E": "neither",
+    "A-F": "neither",
+    "D-F": "series",
+    "E-G": "series",
+    "A-G": "neither"
+  }
+}
